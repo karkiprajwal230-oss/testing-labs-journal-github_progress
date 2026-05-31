@@ -7,7 +7,7 @@ Hardware refers ti the physical parts of a computer that can be seen and touched
 
 ## Explain Software
 Write **at least 50 words** explaining what software is.
-software is a collection of programs and instruction that tell a computer what tasks to perform. unlike hardware software cannot be physically touvhed. examples of software include opreating system like windows web browsers like chrome and application such as microsoft word. software allows users to interact with hardware and complete diffrent tasks efficiently.
+software is a collection of programs and instruction that tell a computer what tasks to perform. unlike hardware software cannot be physically touched. examples of software include opreating system like windows web browsers like chrome and application such as microsoft word. software allows users to interact with hardware and complete diffrent tasks efficiently.
 
 
 
